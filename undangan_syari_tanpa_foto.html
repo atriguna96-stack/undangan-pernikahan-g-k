@@ -1,0 +1,421 @@
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Pernikahan — A. Tri Guna & Kirana Anugerah Putri</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --gold:#B8972A;--gold-light:#D4AF37;--gold-pale:#F5EDD0;--gold-dark:#8B6914;
+  --cream:#FDFAF3;--white:#FFFFFF;--text-dark:#2C2416;--text-mid:#6B5B35;
+  --border-gold:rgba(184,151,42,0.35)
+}
+html{scroll-behavior:smooth}
+body{font-family:'Cormorant Garamond',serif;background:var(--cream);color:var(--text-dark);overflow-x:hidden}
+.page{max-width:480px;margin:0 auto;background:var(--white);min-height:100vh;overflow:hidden}
+
+/* COVER */
+.cover{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:3rem 2rem;background:var(--white);text-align:center;position:relative}
+.cover::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at top,rgba(245,237,208,0.5) 0%,transparent 60%);pointer-events:none}
+.bismillah{font-family:'Noto Naskh Arabic',serif;font-size:22px;color:var(--gold-dark);margin-bottom:1.2rem;line-height:1.8}
+.cover-label{font-family:'Cinzel',serif;font-size:10px;letter-spacing:4px;color:var(--text-mid);text-transform:uppercase;margin-bottom:0.75rem}
+.couple-names{font-family:'Cinzel',serif;font-size:28px;font-weight:600;color:var(--text-dark);line-height:1.2;display:block}
+.ampersand{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:44px;color:var(--gold);display:block;margin:0.1rem 0}
+.divider-gold{width:80px;height:1px;background:var(--gold);margin:1.2rem auto}
+.divider-orn{display:flex;align-items:center;gap:8px;justify-content:center;margin:1rem 0}
+.divider-orn span{width:40px;height:0.5px;background:var(--gold)}
+.cover-date{font-size:14px;letter-spacing:2px;color:var(--text-mid);margin:0.5rem 0 0.25rem}
+.cover-hijri{font-family:'Noto Naskh Arabic',serif;font-size:15px;color:var(--gold-dark)}
+.guest-banner{background:var(--gold-pale);border:0.5px solid var(--border-gold);padding:0.8rem 1.5rem;text-align:center;width:100%;margin-top:1.5rem}
+.guest-banner p{font-size:11px;letter-spacing:1px;color:var(--text-mid);text-transform:uppercase;margin-bottom:3px}
+.guest-banner strong{font-family:'Cinzel',serif;font-size:15px;color:var(--gold-dark)}
+.open-btn{background:none;border:0.5px solid var(--gold);padding:10px 28px;font-family:'Cinzel',serif;font-size:10px;letter-spacing:3px;color:var(--gold-dark);cursor:pointer;text-transform:uppercase;margin-top:1.5rem}
+.open-btn:hover{background:var(--gold-pale)}
+
+/* SECTIONS */
+.section{padding:2.5rem 1.5rem;border-top:0.5px solid var(--border-gold)}
+.section-alt{background:var(--gold-pale)}
+.section-title{font-family:'Cinzel',serif;font-size:10px;letter-spacing:3px;color:var(--text-mid);text-transform:uppercase;text-align:center;margin-bottom:1.5rem}
+
+/* COUNTDOWN */
+.cd-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.cd-box{background:var(--white);border:0.5px solid var(--border-gold);padding:0.8rem 0.5rem;text-align:center;position:relative;overflow:hidden}
+.cd-box::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--gold)}
+.cd-num{font-family:'Cinzel',serif;font-size:28px;font-weight:600;color:var(--gold-dark);display:block;line-height:1}
+.cd-label{font-size:9px;letter-spacing:2px;color:var(--text-mid);text-transform:uppercase;margin-top:5px;display:block}
+.cd-done{text-align:center;font-family:'Cinzel',serif;font-size:13px;color:var(--gold-dark);letter-spacing:2px;padding:1rem 0}
+
+/* AYAT */
+.ayat-arabic{font-family:'Noto Naskh Arabic',serif;font-size:20px;line-height:2.2;color:var(--text-dark);margin-bottom:1rem;text-align:center}
+.ayat-latin{font-style:italic;font-size:14px;color:var(--text-mid);line-height:1.8;margin-bottom:0.75rem;text-align:center}
+.ayat-ref{font-size:11px;letter-spacing:1px;color:var(--gold-dark);text-align:center}
+
+/* PARADISE ANIMATION */
+.paradise{width:100%;height:220px;position:relative;overflow:hidden;background:linear-gradient(180deg,#0a1628 0%,#0d2444 30%,#1a4a2e 65%,#2d6e40 100%)}
+.star{position:absolute;border-radius:50%;background:#fff;animation:twinkle var(--d,3s) ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:0.2;transform:scale(1)}50%{opacity:1;transform:scale(1.4)}}
+.moon{position:absolute;top:18px;left:50%;transform:translateX(-50%);width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#F5EDD0,#D4AF37);box-shadow:0 0 18px rgba(212,175,55,0.5),0 0 40px rgba(212,175,55,0.2);animation:moonGlow 4s ease-in-out infinite}
+@keyframes moonGlow{0%,100%{box-shadow:0 0 18px rgba(212,175,55,0.5),0 0 40px rgba(212,175,55,0.2)}50%{box-shadow:0 0 28px rgba(212,175,55,0.8),0 0 60px rgba(212,175,55,0.3)}}
+.river{position:absolute;bottom:55px;left:0;right:0;height:12px;overflow:hidden}
+.river-wave{position:absolute;width:200%;height:100%;background:repeating-linear-gradient(90deg,rgba(100,200,255,0.6) 0px,rgba(150,230,255,0.8) 8px,rgba(100,200,255,0.6) 16px);animation:riverFlow 2.5s linear infinite}
+@keyframes riverFlow{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.tree{position:absolute;bottom:55px}
+.tree-trunk{width:6px;margin:0 auto;background:#5a3010}
+.tree-crown{border-radius:50% 50% 40% 40%;margin:0 auto;animation:sway var(--sw,4s) ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-2deg) translateX(-1px)}50%{transform:rotate(2deg) translateX(1px)}}
+.flower{position:absolute;bottom:58px;animation:bloomFloat var(--bf,5s) ease-in-out infinite}
+.petal{width:6px;height:10px;border-radius:50%;position:absolute;top:0;left:50%;transform-origin:50% 100%}
+.flower-center{width:5px;height:5px;border-radius:50%;position:absolute;top:2px;left:50%;transform:translateX(-50%);background:#F5EDD0}
+@keyframes bloomFloat{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-4px) rotate(3deg)}}
+.ray{position:absolute;top:0;width:2px;opacity:0;background:linear-gradient(180deg,rgba(212,175,55,0.5),transparent);transform-origin:top center;animation:rayShine var(--rs,6s) ease-in-out infinite}
+@keyframes rayShine{0%,100%{opacity:0;height:60px}40%,60%{opacity:0.6;height:120px}}
+.bird{position:absolute;animation:birdFly var(--bf2,8s) linear infinite}
+.bird svg{animation:birdFlap 0.5s ease-in-out infinite alternate}
+@keyframes birdFly{0%{transform:translateX(-30px) translateY(0)}100%{transform:translateX(520px) translateY(-15px)}}
+@keyframes birdFlap{0%{transform:scaleY(1)}100%{transform:scaleY(0.6)}}
+.particle{position:absolute;width:3px;height:3px;border-radius:50%;background:rgba(212,175,55,0.7);animation:particleRise var(--pr,6s) ease-in-out infinite}
+@keyframes particleRise{0%{opacity:0;transform:translateY(0) scale(1)}50%{opacity:0.8}100%{opacity:0;transform:translateY(-80px) scale(0.3)}}
+.grass{position:absolute;bottom:0;left:0;right:0;height:60px;background:linear-gradient(180deg,#2d6e40,#1e5530)}
+.grass::before{content:'';position:absolute;top:-8px;left:0;right:0;height:16px;background:radial-gradient(ellipse at 50% 100%,#3d8a52 0%,transparent 70%)}
+.paradise-ayat{position:absolute;bottom:8px;left:0;right:0;text-align:center;font-family:'Noto Naskh Arabic',serif;font-size:11px;color:rgba(245,237,208,0.85);letter-spacing:0.5px;padding:0 8px}
+
+/* EVENT */
+.event-card{border:0.5px solid var(--border-gold);padding:1.5rem;margin-bottom:1rem;position:relative;background:var(--white)}
+.event-card::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:var(--gold)}
+.event-type{font-family:'Cinzel',serif;font-size:9px;letter-spacing:3px;color:var(--gold-dark);text-transform:uppercase;margin-bottom:0.4rem}
+.event-name{font-size:20px;font-weight:600;color:var(--text-dark);margin-bottom:0.8rem}
+.event-detail{display:flex;align-items:flex-start;gap:10px;margin-bottom:0.5rem;font-size:13px;color:var(--text-mid)}
+.event-icon{color:var(--gold);font-size:14px;margin-top:2px;flex-shrink:0}
+.map-btn-single{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold-pale);background:var(--gold-dark);border:none;padding:11px 16px;text-decoration:none;margin-top:1.2rem;font-family:'Cinzel',serif;cursor:pointer}
+.map-btn-single:hover{background:var(--gold)}
+.map-location-note{font-size:11px;color:var(--text-mid);text-align:center;margin-top:6px;font-style:italic}
+
+/* ADAB */
+.adab-tabs{display:flex;gap:0;margin-bottom:1.5rem;border:0.5px solid var(--border-gold)}
+.adab-tab{flex:1;padding:8px 4px;font-family:'Cinzel',serif;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;text-align:center;cursor:pointer;color:var(--text-mid);background:var(--white);border:none;border-right:0.5px solid var(--border-gold)}
+.adab-tab:last-child{border-right:none}
+.adab-tab.active{background:var(--gold-dark);color:var(--gold-pale)}
+.adab-content{display:none}
+.adab-content.active{display:block}
+.adab-item{display:flex;gap:12px;margin-bottom:1rem;align-items:flex-start}
+.adab-num{font-family:'Cinzel',serif;font-size:16px;color:var(--gold);flex-shrink:0;width:20px;text-align:center;line-height:1.4}
+.adab-text{font-size:13px;color:var(--text-mid);line-height:1.7}
+.adab-text strong{color:var(--text-dark);font-weight:600;display:block;font-size:14px;margin-bottom:2px}
+.adab-arabic{font-family:'Noto Naskh Arabic',serif;font-size:15px;color:var(--gold-dark);display:block;margin-top:4px;line-height:1.8}
+
+/* RSVP */
+.input-field{width:100%;border:0.5px solid var(--border-gold);background:var(--white);padding:10px 14px;font-family:'Cormorant Garamond',serif;font-size:15px;color:var(--text-dark);margin-bottom:10px;outline:none}
+.input-field:focus{border-color:var(--gold)}
+.radio-group{display:flex;gap:16px;margin-bottom:12px}
+.radio-opt{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--text-mid);cursor:pointer}
+.radio-opt input{accent-color:var(--gold)}
+.submit-btn{width:100%;background:var(--gold-dark);color:var(--gold-pale);border:none;padding:12px;font-family:'Cinzel',serif;font-size:11px;letter-spacing:3px;cursor:pointer;text-transform:uppercase}
+.submit-btn:hover{background:var(--gold)}
+.rsvp-success{display:none;text-align:center;padding:1.5rem;font-size:14px;color:var(--gold-dark);font-style:italic;line-height:1.8}
+
+/* FOOTER */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.65s ease,transform 0.65s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.orn{display:block;margin:0 auto;opacity:0.7}
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- COVER -->
+<section class="cover" id="sec-cover">
+  <svg class="orn" width="200" height="50" viewBox="0 0 200 50" xmlns="http://www.w3.org/2000/svg" style="margin-bottom:1.5rem">
+    <line x1="5" y1="25" x2="82" y2="25" stroke="#B8972A" stroke-width="0.5"/>
+    <line x1="118" y1="25" x2="195" y2="25" stroke="#B8972A" stroke-width="0.5"/>
+    <circle cx="100" cy="25" r="10" fill="none" stroke="#B8972A" stroke-width="0.5"/>
+    <circle cx="100" cy="25" r="5" fill="none" stroke="#B8972A" stroke-width="0.5"/>
+    <circle cx="100" cy="25" r="2" fill="#B8972A"/>
+    <circle cx="78" cy="25" r="2.5" fill="none" stroke="#B8972A" stroke-width="0.5"/>
+    <circle cx="122" cy="25" r="2.5" fill="none" stroke="#B8972A" stroke-width="0.5"/>
+    <path d="M50 25 Q65 10 78 25" fill="none" stroke="#B8972A" stroke-width="0.5"/>
+    <path d="M122 25 Q135 10 150 25" fill="none" stroke="#B8972A" stroke-width="0.5"/>
+    <path d="M100 15 L102 9 L100 4 L98 9 Z" fill="#B8972A" opacity="0.5"/>
+  </svg>
+  <div class="bismillah reveal">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+  <div class="cover-label reveal">Undangan Pernikahan</div>
+  <div class="reveal" style="margin:0.75rem 0">
+    <span class="couple-names">A. Tri Guna</span>
+    <span class="ampersand">&</span>
+    <span class="couple-names">Kirana Anugerah Putri</span>
+  </div>
+  <div class="divider-orn reveal">
+    <span></span>
+    <svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 0.5L8.5 5H13L9.5 7.5L11 12L7 9.5L3 12L4.5 7.5L1 5H5.5Z" fill="#B8972A" opacity="0.45"/></svg>
+    <span></span>
+  </div>
+  <div class="cover-date reveal">Sabtu, 26 September 2026</div>
+  <div class="cover-hijri reveal">٣ رَبِيعٍ الثَّانِي ١٤٤٨ هِجْرِيَّة</div>
+  <div class="divider-gold reveal"></div>
+  <div class="guest-banner reveal">
+    <p>Kepada Yth. Bapak/Ibu/Saudara/i</p>
+    <strong id="guest-name-display">—</strong>
+  </div>
+  <button class="open-btn reveal" onclick="document.getElementById('sec-countdown').scrollIntoView({behavior:'smooth'})">Buka Undangan</button>
+  <svg class="orn" width="180" height="28" viewBox="0 0 180 28" xmlns="http://www.w3.org/2000/svg" style="margin-top:2rem;opacity:0.35">
+    <line x1="5" y1="14" x2="82" y2="14" stroke="#B8972A" stroke-width="0.5"/>
+    <line x1="98" y1="14" x2="175" y2="14" stroke="#B8972A" stroke-width="0.5"/>
+    <path d="M82 14 Q90 4 98 14" fill="none" stroke="#B8972A" stroke-width="0.5"/>
+  </svg>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="section reveal" id="sec-countdown">
+  <div class="section-title">Menuju Hari Bahagia</div>
+  <div class="cd-grid" id="cd-grid">
+    <div class="cd-box"><span class="cd-num" id="cd-days">00</span><span class="cd-label">Hari</span></div>
+    <div class="cd-box"><span class="cd-num" id="cd-hours">00</span><span class="cd-label">Jam</span></div>
+    <div class="cd-box"><span class="cd-num" id="cd-mins">00</span><span class="cd-label">Menit</span></div>
+    <div class="cd-box"><span class="cd-num" id="cd-secs">00</span><span class="cd-label">Detik</span></div>
+  </div>
+  <div class="cd-done" id="cd-done" style="display:none">✦ Alhamdulillah — Hari Pernikahan Telah Tiba ✦</div>
+</section>
+
+<!-- AYAT -->
+<section class="section section-alt reveal" id="sec-ayat">
+  <div class="ayat-arabic">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div>
+  <div class="ayat-latin">"Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."</div>
+  <div class="ayat-ref">— QS. Ar-Rum: 21 —</div>
+</section>
+
+<!-- PARADISE ANIMATION -->
+<section class="section reveal" style="padding:0;border-top:0.5px solid var(--border-gold)">
+  <div style="padding:1.5rem 1.5rem 1rem;text-align:center">
+    <div class="section-title" style="margin-bottom:0.5rem">Gambaran Surga</div>
+    <p style="font-size:12px;color:var(--text-mid);font-style:italic;margin-bottom:1rem">Semoga pernikahan ini menjadi jalan menuju surga-Nya</p>
+  </div>
+  <div class="paradise" id="paradise-canvas"></div>
+  <div style="padding:1rem 1.5rem;background:var(--gold-pale);border-top:0.5px solid var(--border-gold)">
+    <p style="font-family:'Noto Naskh Arabic',serif;font-size:16px;color:var(--gold-dark);text-align:center;line-height:2">فِيهَا أَنْهَارٌ مِّن مَّاءٍ غَيْرِ آسِنٍ وَأَنْهَارٌ مِّن لَّبَنٍ لَّمْ يَتَغَيَّرْ طَعْمُهُ</p>
+    <p style="font-size:12px;font-style:italic;color:var(--text-mid);text-align:center;margin-top:4px">"Di dalamnya ada sungai-sungai dari air yang tidak berubah rasa dan baunya..." — QS. Muhammad: 15</p>
+  </div>
+</section>
+
+<!-- EVENT -->
+<section class="section reveal" id="sec-event">
+  <div class="section-title">Detail Acara</div>
+  <div style="background:var(--gold-pale);border:0.5px solid var(--border-gold);padding:1rem 1.25rem;margin-bottom:1.25rem;text-align:center">
+    <div style="font-family:'Cinzel',serif;font-size:9px;letter-spacing:3px;color:var(--gold-dark);text-transform:uppercase;margin-bottom:4px">Lokasi</div>
+    <div style="font-size:14px;color:var(--text-dark);font-weight:600;margin-bottom:2px">Gedung Pertemuan</div>
+    <div style="font-size:12px;color:var(--text-mid);line-height:1.6">Jl. Taman Mini I No.3, RW.3, Pinang Ranti<br>Kec. Makasar, Jakarta Timur 13560</div>
+    <a class="map-btn-single" href="https://maps.app.goo.gl/3NE1UvaBdgQkgy4a7" target="_blank">
+      <i class="ti ti-map-2" style="font-size:16px"></i> Buka Google Maps
+    </a>
+    <p class="map-location-note">Akad: Lantai 2 &nbsp;·&nbsp; Resepsi: Lantai 1</p>
+  </div>
+  <div class="event-card">
+    <div class="event-type">Akad Nikah</div>
+    <div class="event-name">Ijab Qabul</div>
+    <div class="event-detail"><i class="ti ti-calendar event-icon"></i><span>Sabtu, 26 September 2026</span></div>
+    <div class="event-detail"><i class="ti ti-clock event-icon"></i><span>08.00 – 09.00 WIB</span></div>
+    <div class="event-detail"><i class="ti ti-building event-icon"></i><span>Lantai 2</span></div>
+  </div>
+  <div class="event-card">
+    <div class="event-type">Resepsi</div>
+    <div class="event-name">Walimatul 'Ursy</div>
+    <div class="event-detail"><i class="ti ti-calendar event-icon"></i><span>Sabtu, 26 September 2026</span></div>
+    <div class="event-detail"><i class="ti ti-clock event-icon"></i><span>10.00 – 12.00 WIB</span></div>
+    <div class="event-detail"><i class="ti ti-building event-icon"></i><span>Lantai 1</span></div>
+  </div>
+</section>
+
+<!-- ADAB -->
+<section class="section section-alt reveal" id="sec-adab">
+  <div class="section-title">Adab Islami Pernikahan</div>
+  <div class="adab-tabs">
+    <button class="adab-tab active" onclick="switchAdab('tamu')">Tamu</button>
+    <button class="adab-tab" onclick="switchAdab('mempelai')">Mempelai</button>
+    <button class="adab-tab" onclick="switchAdab('doa')">Doa</button>
+  </div>
+  <div class="adab-content active" id="adab-tamu">
+    <div class="adab-item"><span class="adab-num">١</span><div class="adab-text"><strong>Penuhi Undangan Walimah</strong>Menghadiri walimatul 'ursy adalah sunnah yang sangat dianjurkan Rasulullah ﷺ.<span class="adab-arabic">مَنْ دُعِيَ إِلَى وَلِيمَةٍ فَلْيُجِبْ</span></div></div>
+    <div class="adab-item"><span class="adab-num">٢</span><div class="adab-text"><strong>Berpakaian Sopan & Menutup Aurat</strong>Hadir dengan pakaian yang menutup aurat, sederhana, dan tidak berlebihan.</div></div>
+    <div class="adab-item"><span class="adab-num">٣</span><div class="adab-text"><strong>Mendoakan Kedua Mempelai</strong>Sunnah mendoakan pasangan yang baru menikah dengan doa keberkahan.<span class="adab-arabic">بَارَكَ اللهُ لَكَ وَبَارَكَ عَلَيْكَ</span></div></div>
+    <div class="adab-item"><span class="adab-num">٤</span><div class="adab-text"><strong>Jaga Pandangan & Pergaulan</strong>Menundukkan pandangan dan menjaga ikhtilath antara yang bukan mahram.</div></div>
+    <div class="adab-item"><span class="adab-num">٥</span><div class="adab-text"><strong>Tidak Membuat Keramaian Berlebihan</strong>Hindari hal-hal yang bertentangan dengan adab islami selama walimah.</div></div>
+  </div>
+  <div class="adab-content" id="adab-mempelai">
+    <div class="adab-item"><span class="adab-num">١</span><div class="adab-text"><strong>Niat Karena Allah</strong>Menikah dengan niat ibadah untuk menyempurnakan separuh agama dan membangun keluarga sakinah mawaddah warahmah.</div></div>
+    <div class="adab-item"><span class="adab-num">٢</span><div class="adab-text"><strong>Shalat Dua Rakaat Bersama</strong>Dianjurkan suami mengimami shalat dua rakaat bersama istri dan membaca doa.<span class="adab-arabic">اللَّهُمَّ بَارِكْ لِي فِي أَهْلِي وَبَارِكْ لَهُمْ فِيَّ</span></div></div>
+    <div class="adab-item"><span class="adab-num">٣</span><div class="adab-text"><strong>Suami Memegang Ubun-Ubun Istri</strong>Sunnah suami meletakkan tangan di ubun-ubun istri sambil membaca doa.<span class="adab-arabic">اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا وَخَيْرَ مَا جَبَلْتَهَا عَلَيْهِ</span></div></div>
+    <div class="adab-item"><span class="adab-num">٤</span><div class="adab-text"><strong>Muasyarah bil Ma'ruf</strong>Bergaul dengan pasangan secara baik, penuh kasih sayang, menjalankan hak & kewajiban sesuai syariat.</div></div>
+    <div class="adab-item"><span class="adab-num">٥</span><div class="adab-text"><strong>Menunaikan Walimah</strong>Melaksanakan walimatul 'ursy sebagai syiar pernikahan dan rasa syukur kepada Allah.</div></div>
+  </div>
+  <div class="adab-content" id="adab-doa">
+    <div class="adab-item"><span class="adab-num" style="font-size:12px">دعاء</span><div class="adab-text"><strong>Doa untuk Mempelai</strong><span class="adab-arabic">بَارَكَ اللهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</span><em style="display:block;margin-top:6px;font-size:12px;color:var(--text-mid)">"Semoga Allah memberkahi dan menyatukan kalian dalam kebaikan."</em></div></div>
+    <div class="adab-item"><span class="adab-num" style="font-size:12px">دعاء</span><div class="adab-text"><strong>Doa Keluarga Sakinah</strong><span class="adab-arabic">رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ</span><em style="display:block;margin-top:6px;font-size:12px;color:var(--text-mid)">"Ya Tuhan, anugerahkanlah pasangan dan keturunan yang menyenangkan hati." — QS. Al-Furqan: 74</em></div></div>
+    <div class="adab-item"><span class="adab-num" style="font-size:12px">دعاء</span><div class="adab-text"><strong>Doa Sebelum Bercampur</strong><span class="adab-arabic">بِسْمِ اللهِ، اللَّهُمَّ جَنِّبْنَا الشَّيْطَانَ وَجَنِّبِ الشَّيْطَانَ مَا رَزَقْتَنَا</span><em style="display:block;margin-top:6px;font-size:12px;color:var(--text-mid)">"Dengan nama Allah, ya Allah jauhkan kami dari setan dan jauhkan setan dari rezeki yang Engkau anugerahkan."</em></div></div>
+  </div>
+</section>
+
+<!-- RSVP -->
+<section class="section section-alt reveal" id="sec-rsvp">
+  <div class="section-title">Konfirmasi Kehadiran</div>
+  <p style="font-size:13px;color:var(--text-mid);text-align:center;margin-bottom:1.2rem">Mohon konfirmasi kehadiran Anda agar kami dapat mempersiapkan penyambutan dengan sebaik-baiknya.</p>
+  <div id="rsvp-form">
+    <input class="input-field" type="text" id="rsvp-name" placeholder="Nama lengkap Anda">
+    <input class="input-field" type="number" id="rsvp-guests" placeholder="Jumlah tamu (termasuk Anda)" min="1">
+    <div class="radio-group">
+      <label class="radio-opt"><input type="radio" name="attend" value="hadir" checked> Insya Allah Hadir</label>
+      <label class="radio-opt"><input type="radio" name="attend" value="tidak"> Berhalangan Hadir</label>
+    </div>
+    <textarea class="input-field" id="rsvp-msg" rows="3" placeholder="Doa & ucapan untuk kedua mempelai..."></textarea>
+    <button class="submit-btn" onclick="submitRSVP()">Kirim Konfirmasi</button>
+  </div>
+  <div class="rsvp-success" id="rsvp-success">
+    <div style="font-size:28px;color:var(--gold);margin-bottom:0.5rem">✦</div>
+    <em>Jazākumullāhu Khayran</em><br>
+    <span style="font-size:12px;color:var(--text-mid)">Konfirmasi kehadiran Anda telah kami terima.<br>Semoga Allah memudahkan perjalanan Anda.</span>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<section class="section reveal" id="sec-footer" style="text-align:center;padding-bottom:3rem">
+  <div style="font-family:'Noto Naskh Arabic',serif;font-size:20px;color:var(--gold-dark);margin-bottom:0.5rem;line-height:2">اَللّٰهُمَّ بَارِكْ لَهُمَا وَبَارِكْ عَلَيْهِمَا وَجَمَعَ بَيْنَهُمَا فِيْ خَيْرٍ</div>
+  <p style="font-size:12px;font-style:italic;color:var(--text-mid);margin-bottom:1.5rem;line-height:1.7">"Ya Allah, berkahilah mereka dan satukan mereka dalam kebaikan."</p>
+  <div class="divider-orn"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0.5L7.2 4.5H11.5L8.2 7.2L9.4 11.5L6 8.8L2.6 11.5L3.8 7.2L0.5 4.5H4.8Z" fill="#B8972A" opacity="0.4"/></svg><span></span></div>
+  <div style="font-size:13px;color:var(--text-mid);line-height:1.8;text-align:center;margin-bottom:0.75rem">Merupakan kehormatan dan kebahagiaan bagi kami<br>apabila Bapak/Ibu/Saudara/i berkenan hadir<br>untuk mendoakan dan memberikan restu.</div>
+  <div style="font-family:'Cinzel',serif;font-size:15px;color:var(--text-dark);margin-top:1.25rem;text-align:center">
+    A. Tri Guna<br>
+    <span style="font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold);font-size:20px">&</span><br>
+    Kirana Anugerah Putri
+  </div>
+  <div style="font-size:14px;color:var(--gold-dark);margin-top:0.75rem;font-style:italic;text-align:center">بارك الله لكما وبارك عليكما وجمع بينكما في خير</div>
+  <div style="margin-top:2rem;padding-top:1.5rem;border-top:0.5px solid var(--border-gold);font-size:10px;color:var(--text-mid);letter-spacing:1.5px">UNDANGAN INI DIBUAT KHUSUS UNTUK TAMU YANG TERTERA</div>
+</section>
+
+</div>
+
+<script>
+// ── Guest name from URL
+const urlParams = new URLSearchParams(window.location.search);
+document.getElementById('guest-name-display').textContent = urlParams.get('tamu') || '—';
+
+// ── Countdown to Sep 26, 2026 08:00 WIB (UTC+7)
+const target = new Date('2026-09-26T08:00:00+07:00').getTime();
+function updateCD(){
+  const diff = target - Date.now();
+  if(diff <= 0){
+    document.getElementById('cd-grid').style.display = 'none';
+    document.getElementById('cd-done').style.display = 'block';
+    return;
+  }
+  const d=Math.floor(diff/86400000),
+        h=Math.floor((diff%86400000)/3600000),
+        m=Math.floor((diff%3600000)/60000),
+        s=Math.floor((diff%60000)/1000);
+  document.getElementById('cd-days').textContent  = String(d).padStart(2,'0');
+  document.getElementById('cd-hours').textContent = String(h).padStart(2,'0');
+  document.getElementById('cd-mins').textContent  = String(m).padStart(2,'0');
+  document.getElementById('cd-secs').textContent  = String(s).padStart(2,'0');
+}
+updateCD(); setInterval(updateCD, 1000);
+
+// ── Adab tabs
+function switchAdab(tab){
+  const ids = ['tamu','mempelai','doa'];
+  document.querySelectorAll('.adab-tab').forEach((t,i) => t.classList.toggle('active', ids[i]===tab));
+  document.querySelectorAll('.adab-content').forEach(c => c.classList.remove('active'));
+  document.getElementById('adab-'+tab).classList.add('active');
+}
+
+// ── RSVP
+function submitRSVP(){
+  if(!document.getElementById('rsvp-name').value.trim()){
+    document.getElementById('rsvp-name').focus(); return;
+  }
+  document.getElementById('rsvp-form').style.display = 'none';
+  document.getElementById('rsvp-success').style.display = 'block';
+}
+
+// ── Scroll reveal
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, {threshold: 0.08});
+document.querySelectorAll('.reveal').forEach(r => obs.observe(r));
+
+// ── Paradise animation
+function buildParadise(){
+  const c = document.getElementById('paradise-canvas');
+  const W = c.offsetWidth || 480;
+
+  for(let i=0;i<35;i++){
+    const s = document.createElement('div'); s.className='star';
+    const sz = Math.random()*2.5+1;
+    s.style.cssText=`width:${sz}px;height:${sz}px;top:${Math.random()*55}%;left:${Math.random()*100}%;--d:${(Math.random()*3+2).toFixed(1)}s;animation-delay:${(Math.random()*3).toFixed(1)}s`;
+    c.appendChild(s);
+  }
+
+  const moon = document.createElement('div'); moon.className='moon'; c.appendChild(moon);
+
+  for(let i=0;i<6;i++){
+    const r = document.createElement('div'); r.className='ray';
+    r.style.cssText=`left:${15+i*14}%;top:0;--rs:${(4+Math.random()*4).toFixed(1)}s;animation-delay:${(i*0.8).toFixed(1)}s;transform:rotate(${(Math.random()*10-5).toFixed(1)}deg)`;
+    c.appendChild(r);
+  }
+
+  const river = document.createElement('div'); river.className='river';
+  const wave = document.createElement('div'); wave.className='river-wave';
+  river.appendChild(wave); c.appendChild(river);
+
+  const treeData=[
+    {x:30,h:75,cw:28,ch:36,col:'#1a5c2a',sw:5},
+    {x:75,h:85,cw:22,ch:28,col:'#2d7a3a',sw:4},
+    {x:160,h:70,cw:30,ch:38,col:'#1a5c2a',sw:5},
+    {x:260,h:90,cw:24,ch:32,col:'#2d7a3a',sw:4},
+    {x:330,h:68,cw:26,ch:34,col:'#1a5c2a',sw:5},
+    {x:400,h:80,cw:20,ch:26,col:'#2d7a3a',sw:4},
+    {x:440,h:72,cw:28,ch:36,col:'#1a5c2a',sw:5},
+  ];
+  treeData.forEach(t => {
+    const tree = document.createElement('div'); tree.className='tree'; tree.style.left=t.x+'px';
+    const crown = document.createElement('div'); crown.className='tree-crown';
+    crown.style.cssText=`width:${t.cw}px;height:${t.ch}px;background:${t.col};--sw:${(3+Math.random()*2).toFixed(1)}s;animation-delay:${(Math.random()*2).toFixed(1)}s`;
+    const trunk = document.createElement('div'); trunk.className='tree-trunk';
+    trunk.style.cssText=`height:${t.h-t.ch}px;width:${t.sw}px`;
+    tree.appendChild(crown); tree.appendChild(trunk); c.appendChild(tree);
+  });
+
+  const flowerColors=[['#E8A0C0','#D4608A'],['#F5C842','#D4A010'],['#A0C8F0','#5090D0'],['#C8A0E8','#9060C0']];
+  for(let i=0;i<12;i++){
+    const f = document.createElement('div'); f.className='flower';
+    const col = flowerColors[i%flowerColors.length];
+    f.style.cssText=`left:${20+i*35+Math.random()*15}px;--bf:${(4+Math.random()*3).toFixed(1)}s;animation-delay:${(Math.random()*3).toFixed(1)}s`;
+    for(let p=0;p<5;p++){
+      const petal = document.createElement('div'); petal.className='petal';
+      petal.style.cssText=`background:${col[0]};transform:rotate(${p*72}deg) translateX(-50%);margin-left:0`;
+      f.appendChild(petal);
+    }
+    const fc = document.createElement('div'); fc.className='flower-center'; f.appendChild(fc);
+    c.appendChild(f);
+  }
+
+  for(let i=0;i<3;i++){
+    const b = document.createElement('div'); b.className='bird';
+    b.style.cssText=`top:${20+i*15}px;--bf2:${10+i*4}s;animation-delay:${i*3.5}s`;
+    b.innerHTML=`<svg width="14" height="8" viewBox="0 0 14 8"><path d="M0 4 Q3.5 0 7 4 Q10.5 0 14 4" fill="none" stroke="rgba(245,237,208,0.8)" stroke-width="1.2"/></svg>`;
+    c.appendChild(b);
+  }
+
+  for(let i=0;i<18;i++){
+    const p = document.createElement('div'); p.className='particle';
+    p.style.cssText=`left:${Math.random()*100}%;bottom:${20+Math.random()*40}px;--pr:${(5+Math.random()*4).toFixed(1)}s;animation-delay:${(Math.random()*5).toFixed(1)}s`;
+    c.appendChild(p);
+  }
+
+  const grass = document.createElement('div'); grass.className='grass'; c.appendChild(grass);
+
+  const ayat = document.createElement('div'); ayat.className='paradise-ayat';
+  ayat.textContent='جَنَّاتٍ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ';
+  c.appendChild(ayat);
+}
+buildParadise();
+</script>
+</body>
+</html>
